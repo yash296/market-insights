@@ -72,6 +72,8 @@ npm run dev
    - Current stock price and percentage change
    - AI-generated market sentiment (Bullish/Bearish/Neutral) and summary
    - Recent news headlines with sources and timestamps
+   - Risk factors
+   - Actionable Insights
 
 ## API Endpoint
 
